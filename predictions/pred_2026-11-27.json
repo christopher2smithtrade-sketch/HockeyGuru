@@ -11656,5 +11656,189 @@
    "main": false,
    "late": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-11-27",
+  "matched": 442,
+  "scratched": 47,
+  "brier": 0.1005,
+  "sog_mae": 1.09,
+  "dk_mae": 4.4,
+  "hit_rate": 0.122,
+  "avg_p": 0.14,
+  "tiers": {
+   "C": {
+    "n": 56,
+    "p_sum": 11.1855,
+    "hits": 10,
+    "sog": 90.0,
+    "e_sog": 99.24999999999999,
+    "dk": 408.30000000000007,
+    "e_dk": 411.0899999999999,
+    "hit_rate": 0.179,
+    "avg_p": 0.2,
+    "avg_sog": 1.61,
+    "avg_e_sog": 1.77,
+    "avg_dk": 7.3,
+    "avg_e_dk": 7.3
+   },
+   "B": {
+    "n": 38,
+    "p_sum": 9.3836,
+    "hits": 8,
+    "sog": 69.0,
+    "e_sog": 81.82999999999998,
+    "dk": 257.20000000000005,
+    "e_dk": 340.15,
+    "hit_rate": 0.211,
+    "avg_p": 0.247,
+    "avg_sog": 1.82,
+    "avg_e_sog": 2.15,
+    "avg_dk": 6.8,
+    "avg_e_dk": 9.0
+   },
+   "D": {
+    "n": 300,
+    "p_sum": 25.320199999999996,
+    "hits": 21,
+    "sog": 301.0,
+    "e_sog": 311.9599999999999,
+    "dk": 1254.099999999998,
+    "e_dk": 1401.1599999999999,
+    "hit_rate": 0.07,
+    "avg_p": 0.084,
+    "avg_sog": 1.0,
+    "avg_e_sog": 1.04,
+    "avg_dk": 4.2,
+    "avg_e_dk": 4.7
+   },
+   "A": {
+    "n": 11,
+    "p_sum": 3.7258000000000004,
+    "hits": 2,
+    "sog": 19.0,
+    "e_sog": 32.05,
+    "dk": 85.5,
+    "e_dk": 127.27,
+    "hit_rate": 0.182,
+    "avg_p": 0.339,
+    "avg_sog": 1.73,
+    "avg_e_sog": 2.91,
+    "avg_dk": 7.8,
+    "avg_e_dk": 11.6
+   },
+   "B+": {
+    "n": 28,
+    "p_sum": 8.3962,
+    "hits": 8,
+    "sog": 56.0,
+    "e_sog": 70.44000000000001,
+    "dk": 261.2,
+    "e_dk": 298.76,
+    "hit_rate": 0.286,
+    "avg_p": 0.3,
+    "avg_sog": 2.0,
+    "avg_e_sog": 2.52,
+    "avg_dk": 9.3,
+    "avg_e_dk": 10.7
+   },
+   "A+": {
+    "n": 9,
+    "p_sum": 3.7257,
+    "hits": 5,
+    "sog": 30.0,
+    "e_sog": 32.08,
+    "dk": 131.3,
+    "e_dk": 140.37,
+    "hit_rate": 0.556,
+    "avg_p": 0.414,
+    "avg_sog": 3.33,
+    "avg_e_sog": 3.56,
+    "avg_dk": 14.6,
+    "avg_e_dk": 15.6
+   }
+  },
+  "partial": false,
+  "games_left": 0,
+  "goalie": {
+   "n": 22,
+   "started": 21,
+   "dk_mae": 7.0
+  },
+  "top_calls": [
+   {
+    "name": "Leon Draisaitl",
+    "team": "EDM",
+    "grade": "A+",
+    "p_goal": 0.4964,
+    "g": 1,
+    "sog": 4,
+    "dk": 14.5
+   },
+   {
+    "name": "Cutter Gauthier",
+    "team": "ANA",
+    "grade": "A+",
+    "p_goal": 0.4777,
+    "g": 0,
+    "sog": 5,
+    "dk": 10.5
+   },
+   {
+    "name": "Tage Thompson",
+    "team": "BUF",
+    "grade": "A+",
+    "p_goal": 0.4712,
+    "g": 0,
+    "sog": 1,
+    "dk": 6.5
+   },
+   {
+    "name": "Travis Konecny",
+    "team": "PHI",
+    "grade": "A+",
+    "p_goal": 0.3982,
+    "g": 1,
+    "sog": 4,
+    "dk": 19.5
+   },
+   {
+    "name": "Mitch Marner",
+    "team": "VGK",
+    "grade": "A+",
+    "p_goal": 0.381,
+    "g": 0,
+    "sog": 0,
+    "dk": 5.0
+   },
+   {
+    "name": "Connor McDavid",
+    "team": "EDM",
+    "grade": "A+",
+    "p_goal": 0.3808,
+    "g": 1,
+    "sog": 2,
+    "dk": 11.5
+   },
+   {
+    "name": "Jack Eichel",
+    "team": "VGK",
+    "grade": "A+",
+    "p_goal": 0.3782,
+    "g": 1,
+    "sog": 3,
+    "dk": 14.3
+   },
+   {
+    "name": "Matt Boldy",
+    "team": "MIN",
+    "grade": "A+",
+    "p_goal": 0.3727,
+    "g": 0,
+    "sog": 2,
+    "dk": 8.0
+   }
+  ],
+  "preseason": false
+ }
 }
