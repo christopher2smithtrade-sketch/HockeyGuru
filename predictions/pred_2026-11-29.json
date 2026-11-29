@@ -2,7 +2,7 @@
  "date": "2026-11-29",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-11-29T19:18:01",
+ "logged_at": "2026-11-29T21:56:21",
  "games": [
   {
    "game_id": 2026020428,
@@ -775,7 +775,7 @@
    "team": "BOS",
    "opp": "VAN",
    "game_id": 2026020429,
-   "grade": "OUT",
+   "grade": "A+",
    "composite": 42.5,
    "p_goal": 0.4064,
    "e_sog": 3.13,
@@ -1105,7 +1105,7 @@
    "team": "VAN",
    "opp": "BOS",
    "game_id": 2026020429,
-   "grade": "C",
+   "grade": "OUT",
    "composite": 15.6,
    "p_goal": 0.18,
    "e_sog": 1.69,
