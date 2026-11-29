@@ -2,7 +2,7 @@
  "date": "2026-11-28",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-11-29T01:04:08",
+ "logged_at": "2026-11-29T01:41:06",
  "games": [
   {
    "game_id": 2026020415,
@@ -7787,10 +7787,10 @@
    "opp": "LAK",
    "game_id": 2026020426,
    "grade": "D",
-   "composite": 11.3,
-   "p_goal": 0.1432,
-   "e_sog": 1.49,
-   "dk": 4.74,
+   "composite": -7.5,
+   "p_goal": 0.0,
+   "e_sog": 0.0,
+   "dk": 0.74,
    "pp_unit": "",
    "main": true
   },
@@ -8581,7 +8581,7 @@
    "team": "EDM",
    "opp": "SEA",
    "game_id": 2026020427,
-   "grade": "OUT",
+   "grade": "B",
    "composite": 26.6,
    "p_goal": 0.2695,
    "e_sog": 2.38,
@@ -9221,21 +9221,6 @@
    "main": true
   },
   {
-   "pid": "8482487",
-   "name": "Jakub Dobes",
-   "pos": "G",
-   "team": "MTL",
-   "opp": "VGK",
-   "game_id": 2026020415,
-   "grade": "C",
-   "status": "Confirmed",
-   "dk": 11.02,
-   "p_win": 0.496,
-   "e_saves": 27.4,
-   "e_ga": 3.36,
-   "main": false
-  },
-  {
    "pid": "8479979",
    "name": "Jake Oettinger",
    "pos": "G",
@@ -9249,6 +9234,21 @@
    "e_saves": 22.1,
    "e_ga": 2.59,
    "main": true
+  },
+  {
+   "pid": "8482487",
+   "name": "Jakub Dobes",
+   "pos": "G",
+   "team": "MTL",
+   "opp": "VGK",
+   "game_id": 2026020415,
+   "grade": "C",
+   "status": "Confirmed",
+   "dk": 11.02,
+   "p_win": 0.496,
+   "e_saves": 27.4,
+   "e_ga": 3.36,
+   "main": false
   },
   {
    "pid": "8477968",
