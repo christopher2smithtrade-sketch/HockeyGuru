@@ -4678,5 +4678,189 @@
    "e_ga": 3.83,
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-11-30",
+  "matched": 206,
+  "scratched": 26,
+  "brier": 0.1,
+  "sog_mae": 1.03,
+  "dk_mae": 4.3,
+  "hit_rate": 0.112,
+  "avg_p": 0.143,
+  "tiers": {
+   "D": {
+    "n": 137,
+    "p_sum": 11.756699999999995,
+    "hits": 10,
+    "sog": 134.0,
+    "e_sog": 144.06999999999996,
+    "dk": 531.7000000000004,
+    "e_dk": 643.5100000000001,
+    "hit_rate": 0.073,
+    "avg_p": 0.086,
+    "avg_sog": 0.98,
+    "avg_e_sog": 1.05,
+    "avg_dk": 3.9,
+    "avg_e_dk": 4.7
+   },
+   "B+": {
+    "n": 14,
+    "p_sum": 4.0952,
+    "hits": 7,
+    "sog": 33.0,
+    "e_sog": 36.31,
+    "dk": 147.8,
+    "e_dk": 146.54999999999998,
+    "hit_rate": 0.5,
+    "avg_p": 0.293,
+    "avg_sog": 2.36,
+    "avg_e_sog": 2.59,
+    "avg_dk": 10.6,
+    "avg_e_dk": 10.5
+   },
+   "C": {
+    "n": 24,
+    "p_sum": 4.843599999999999,
+    "hits": 5,
+    "sog": 39.0,
+    "e_sog": 43.15,
+    "dk": 136.4,
+    "e_dk": 177.11,
+    "hit_rate": 0.208,
+    "avg_p": 0.202,
+    "avg_sog": 1.62,
+    "avg_e_sog": 1.8,
+    "avg_dk": 5.7,
+    "avg_e_dk": 7.4
+   },
+   "B": {
+    "n": 23,
+    "p_sum": 5.712099999999999,
+    "hits": 1,
+    "sog": 41.0,
+    "e_sog": 52.01,
+    "dk": 120.09999999999998,
+    "e_dk": 212.8,
+    "hit_rate": 0.043,
+    "avg_p": 0.248,
+    "avg_sog": 1.78,
+    "avg_e_sog": 2.26,
+    "avg_dk": 5.2,
+    "avg_e_dk": 9.3
+   },
+   "A": {
+    "n": 6,
+    "p_sum": 2.0841000000000003,
+    "hits": 0,
+    "sog": 13.0,
+    "e_sog": 17.12,
+    "dk": 39.5,
+    "e_dk": 73.74,
+    "hit_rate": 0.0,
+    "avg_p": 0.347,
+    "avg_sog": 2.17,
+    "avg_e_sog": 2.85,
+    "avg_dk": 6.6,
+    "avg_e_dk": 12.3
+   },
+   "A+": {
+    "n": 2,
+    "p_sum": 0.8915,
+    "hits": 0,
+    "sog": 6.0,
+    "e_sog": 7.82,
+    "dk": 14.0,
+    "e_dk": 31.93,
+    "hit_rate": 0.0,
+    "avg_p": 0.446,
+    "avg_sog": 3.0,
+    "avg_e_sog": 3.91,
+    "avg_dk": 7.0,
+    "avg_e_dk": 16.0
+   }
+  },
+  "partial": false,
+  "games_left": 0,
+  "goalie": {
+   "n": 10,
+   "started": 8,
+   "dk_mae": 7.2
+  },
+  "top_calls": [
+   {
+    "name": "Kyle Connor",
+    "team": "WPG",
+    "grade": "A+",
+    "p_goal": 0.4908,
+    "g": 0,
+    "sog": 4,
+    "dk": 6.0
+   },
+   {
+    "name": "Gabriel Vilardi",
+    "team": "WPG",
+    "grade": "A+",
+    "p_goal": 0.4007,
+    "g": 0,
+    "sog": 2,
+    "dk": 8.0
+   },
+   {
+    "name": "Mark Scheifele",
+    "team": "WPG",
+    "grade": "A",
+    "p_goal": 0.3653,
+    "g": 0,
+    "sog": 3,
+    "dk": 9.5
+   },
+   {
+    "name": "Auston Matthews",
+    "team": "TOR",
+    "grade": "A",
+    "p_goal": 0.3598,
+    "g": 0,
+    "sog": 3,
+    "dk": 14.5
+   },
+   {
+    "name": "Rickard Rakell",
+    "team": "PIT",
+    "grade": "A",
+    "p_goal": 0.3576,
+    "g": 0,
+    "sog": 0,
+    "dk": 0.0
+   },
+   {
+    "name": "Cole Caufield",
+    "team": "MTL",
+    "grade": "A",
+    "p_goal": 0.3425,
+    "g": 0,
+    "sog": 1,
+    "dk": 1.5
+   },
+   {
+    "name": "Sidney Crosby",
+    "team": "PIT",
+    "grade": "A",
+    "p_goal": 0.3309,
+    "g": 0,
+    "sog": 2,
+    "dk": 8.0
+   },
+   {
+    "name": "Andrei Svechnikov",
+    "team": "CAR",
+    "grade": "A",
+    "p_goal": 0.328,
+    "g": 0,
+    "sog": 4,
+    "dk": 6.0
+   }
+  ],
+  "preseason": false
+ }
 }
