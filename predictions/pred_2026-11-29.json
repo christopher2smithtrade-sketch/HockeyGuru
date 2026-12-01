@@ -1583,5 +1583,153 @@
    "e_ga": 4.01,
    "main": false
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-11-29",
+  "matched": 40,
+  "scratched": 5,
+  "brier": 0.1302,
+  "sog_mae": 1.23,
+  "dk_mae": 4.6,
+  "hit_rate": 0.175,
+  "avg_p": 0.151,
+  "tiers": {
+   "B": {
+    "n": 3,
+    "p_sum": 0.7612000000000001,
+    "hits": 0,
+    "sog": 4.0,
+    "e_sog": 6.3100000000000005,
+    "dk": 12.3,
+    "e_dk": 22.7,
+    "hit_rate": 0.0,
+    "avg_p": 0.254,
+    "avg_sog": 1.33,
+    "avg_e_sog": 2.1,
+    "avg_dk": 4.1,
+    "avg_e_dk": 7.6
+   },
+   "A+": {
+    "n": 3,
+    "p_sum": 1.2612999999999999,
+    "hits": 2,
+    "sog": 7.0,
+    "e_sog": 8.870000000000001,
+    "dk": 32.5,
+    "e_dk": 38.68,
+    "hit_rate": 0.667,
+    "avg_p": 0.42,
+    "avg_sog": 2.33,
+    "avg_e_sog": 2.96,
+    "avg_dk": 10.8,
+    "avg_e_dk": 12.9
+   },
+   "C": {
+    "n": 6,
+    "p_sum": 1.1982,
+    "hits": 1,
+    "sog": 9.0,
+    "e_sog": 9.71,
+    "dk": 43.5,
+    "e_dk": 37.629999999999995,
+    "hit_rate": 0.167,
+    "avg_p": 0.2,
+    "avg_sog": 1.5,
+    "avg_e_sog": 1.62,
+    "avg_dk": 7.2,
+    "avg_e_dk": 6.3
+   },
+   "D": {
+    "n": 26,
+    "p_sum": 2.1064000000000003,
+    "hits": 3,
+    "sog": 37.0,
+    "e_sog": 26.08,
+    "dk": 143.6,
+    "e_dk": 115.22999999999999,
+    "hit_rate": 0.115,
+    "avg_p": 0.081,
+    "avg_sog": 1.42,
+    "avg_e_sog": 1.0,
+    "avg_dk": 5.5,
+    "avg_e_dk": 4.4
+   },
+   "B+": {
+    "n": 1,
+    "p_sum": 0.3234,
+    "hits": 0,
+    "sog": 3.0,
+    "e_sog": 1.85,
+    "dk": 4.5,
+    "e_dk": 8.87,
+    "hit_rate": 0.0,
+    "avg_p": 0.323,
+    "avg_sog": 3.0,
+    "avg_e_sog": 1.85,
+    "avg_dk": 4.5,
+    "avg_e_dk": 8.9
+   },
+   "A": {
+    "n": 1,
+    "p_sum": 0.3951,
+    "hits": 1,
+    "sog": 2.0,
+    "e_sog": 2.31,
+    "dk": 16.5,
+    "e_dk": 11.2,
+    "hit_rate": 1.0,
+    "avg_p": 0.395,
+    "avg_sog": 2.0,
+    "avg_e_sog": 2.31,
+    "avg_dk": 16.5,
+    "avg_e_dk": 11.2
+   }
+  },
+  "partial": false,
+  "games_left": 0,
+  "goalie": {
+   "n": 2,
+   "started": 2,
+   "dk_mae": 4.4
+  },
+  "top_calls": [
+   {
+    "name": "Morgan Geekie",
+    "team": "BOS",
+    "grade": "A+",
+    "p_goal": 0.4346,
+    "g": 1,
+    "sog": 4,
+    "dk": 19.5
+   },
+   {
+    "name": "Elias Lindholm",
+    "team": "BOS",
+    "grade": "A+",
+    "p_goal": 0.4203,
+    "g": 0,
+    "sog": 0,
+    "dk": 0.0
+   },
+   {
+    "name": "James Hagens",
+    "team": "BOS",
+    "grade": "A+",
+    "p_goal": 0.4064,
+    "g": 1,
+    "sog": 3,
+    "dk": 13.0
+   },
+   {
+    "name": "Pavel Zacha",
+    "team": "BOS",
+    "grade": "A",
+    "p_goal": 0.3951,
+    "g": 1,
+    "sog": 2,
+    "dk": 16.5
+   }
+  ],
+  "preseason": false
+ }
 }
