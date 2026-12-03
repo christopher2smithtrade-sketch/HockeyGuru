@@ -2364,5 +2364,129 @@
    "e_ga": 3.19,
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-02",
+  "matched": 127,
+  "scratched": 21,
+  "brier": 0.1029,
+  "sog_mae": 1.08,
+  "dk_mae": 4.4,
+  "hit_rate": 0.118,
+  "avg_p": 0.13,
+  "tiers": {
+   "D": {
+    "n": 91,
+    "p_sum": 7.5614,
+    "hits": 8,
+    "sog": 87.0,
+    "e_sog": 93.91999999999999,
+    "dk": 387.4000000000001,
+    "e_dk": 418.09999999999997,
+    "hit_rate": 0.088,
+    "avg_p": 0.083,
+    "avg_sog": 0.96,
+    "avg_e_sog": 1.03,
+    "avg_dk": 4.3,
+    "avg_e_dk": 4.6
+   },
+   "C": {
+    "n": 14,
+    "p_sum": 2.7892000000000006,
+    "hits": 1,
+    "sog": 22.0,
+    "e_sog": 25.649999999999995,
+    "dk": 73.6,
+    "e_dk": 101.78,
+    "hit_rate": 0.071,
+    "avg_p": 0.199,
+    "avg_sog": 1.57,
+    "avg_e_sog": 1.83,
+    "avg_dk": 5.3,
+    "avg_e_dk": 7.3
+   },
+   "B": {
+    "n": 10,
+    "p_sum": 2.4431,
+    "hits": 2,
+    "sog": 23.0,
+    "e_sog": 21.71,
+    "dk": 85.1,
+    "e_dk": 92.82,
+    "hit_rate": 0.2,
+    "avg_p": 0.244,
+    "avg_sog": 2.3,
+    "avg_e_sog": 2.17,
+    "avg_dk": 8.5,
+    "avg_e_dk": 9.3
+   },
+   "B+": {
+    "n": 9,
+    "p_sum": 2.6867,
+    "hits": 4,
+    "sog": 17.0,
+    "e_sog": 22.179999999999996,
+    "dk": 105.1,
+    "e_dk": 93.25999999999999,
+    "hit_rate": 0.444,
+    "avg_p": 0.299,
+    "avg_sog": 1.89,
+    "avg_e_sog": 2.46,
+    "avg_dk": 11.7,
+    "avg_e_dk": 10.4
+   },
+   "A": {
+    "n": 3,
+    "p_sum": 1.0339,
+    "hits": 0,
+    "sog": 9.0,
+    "e_sog": 8.46,
+    "dk": 33.0,
+    "e_dk": 34.879999999999995,
+    "hit_rate": 0.0,
+    "avg_p": 0.345,
+    "avg_sog": 3.0,
+    "avg_e_sog": 2.82,
+    "avg_dk": 11.0,
+    "avg_e_dk": 11.6
+   }
+  },
+  "partial": false,
+  "games_left": 0,
+  "goalie": {
+   "n": 6,
+   "started": 5,
+   "dk_mae": 5.2
+  },
+  "top_calls": [
+   {
+    "name": "Kyle Connor",
+    "team": "WPG",
+    "grade": "A",
+    "p_goal": 0.3702,
+    "g": 0,
+    "sog": 2,
+    "dk": 9.9
+   },
+   {
+    "name": "Jimmy Snuggerud",
+    "team": "STL",
+    "grade": "A",
+    "p_goal": 0.3359,
+    "g": 0,
+    "sog": 3,
+    "dk": 10.8
+   },
+   {
+    "name": "Dylan Guenther",
+    "team": "UTA",
+    "grade": "A",
+    "p_goal": 0.3278,
+    "g": 0,
+    "sog": 4,
+    "dk": 12.3
+   }
+  ],
+  "preseason": false
+ }
 }
