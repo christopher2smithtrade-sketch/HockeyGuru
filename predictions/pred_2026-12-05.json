@@ -2,7 +2,7 @@
  "date": "2026-12-05",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-05T22:00:21",
+ "logged_at": "2026-12-05T22:29:08",
  "games": [
   {
    "game_id": 2026020464,
@@ -4401,7 +4401,7 @@
    "team": "COL",
    "opp": "NYR",
    "game_id": 2026020470,
-   "grade": "OUT",
+   "grade": "B+",
    "composite": 31.8,
    "p_goal": 0.3177,
    "e_sog": 2.51,
