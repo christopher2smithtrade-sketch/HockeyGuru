@@ -2,7 +2,7 @@
  "date": "2026-12-04",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-05T02:09:27",
+ "logged_at": "2026-12-05T02:41:15",
  "games": [
   {
    "game_id": 2026020460,
@@ -2933,7 +2933,7 @@
    "opp": "ANA",
    "game_id": 2026020463,
    "grade": "D",
-   "status": "Projected",
+   "status": "Confirmed",
    "dk": 9.01,
    "p_win": 0.355,
    "e_saves": 26.5,
