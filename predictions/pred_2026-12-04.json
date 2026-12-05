@@ -3165,5 +3165,180 @@
    "e_ga": 2.97,
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-04",
+  "matched": 167,
+  "scratched": 24,
+  "brier": 0.1219,
+  "sog_mae": 1.01,
+  "dk_mae": 4.7,
+  "hit_rate": 0.15,
+  "avg_p": 0.147,
+  "tiers": {
+   "B+": {
+    "n": 7,
+    "p_sum": 2.1319,
+    "hits": 1,
+    "sog": 13.0,
+    "e_sog": 17.39,
+    "dk": 49.9,
+    "e_dk": 71.6,
+    "hit_rate": 0.143,
+    "avg_p": 0.305,
+    "avg_sog": 1.86,
+    "avg_e_sog": 2.48,
+    "avg_dk": 7.1,
+    "avg_e_dk": 10.2
+   },
+   "C": {
+    "n": 30,
+    "p_sum": 6.133899999999999,
+    "hits": 5,
+    "sog": 38.0,
+    "e_sog": 52.08,
+    "dk": 161.2,
+    "e_dk": 211.14000000000001,
+    "hit_rate": 0.167,
+    "avg_p": 0.204,
+    "avg_sog": 1.27,
+    "avg_e_sog": 1.74,
+    "avg_dk": 5.4,
+    "avg_e_dk": 7.0
+   },
+   "D": {
+    "n": 109,
+    "p_sum": 9.894299999999998,
+    "hits": 11,
+    "sog": 106.0,
+    "e_sog": 118.58000000000004,
+    "dk": 544.6000000000003,
+    "e_dk": 516.75,
+    "hit_rate": 0.101,
+    "avg_p": 0.091,
+    "avg_sog": 0.97,
+    "avg_e_sog": 1.09,
+    "avg_dk": 5.0,
+    "avg_e_dk": 4.7
+   },
+   "B": {
+    "n": 14,
+    "p_sum": 3.5761999999999996,
+    "hits": 4,
+    "sog": 24.0,
+    "e_sog": 28.380000000000003,
+    "dk": 102.1,
+    "e_dk": 122.24999999999999,
+    "hit_rate": 0.286,
+    "avg_p": 0.255,
+    "avg_sog": 1.71,
+    "avg_e_sog": 2.03,
+    "avg_dk": 7.3,
+    "avg_e_dk": 8.7
+   },
+   "A": {
+    "n": 4,
+    "p_sum": 1.4302,
+    "hits": 3,
+    "sog": 11.0,
+    "e_sog": 11.31,
+    "dk": 84.89999999999999,
+    "e_dk": 45.67,
+    "hit_rate": 0.75,
+    "avg_p": 0.358,
+    "avg_sog": 2.75,
+    "avg_e_sog": 2.83,
+    "avg_dk": 21.2,
+    "avg_e_dk": 11.4
+   },
+   "A+": {
+    "n": 3,
+    "p_sum": 1.3975,
+    "hits": 1,
+    "sog": 8.0,
+    "e_sog": 11.41,
+    "dk": 38.5,
+    "e_dk": 45.33,
+    "hit_rate": 0.333,
+    "avg_p": 0.466,
+    "avg_sog": 2.67,
+    "avg_e_sog": 3.8,
+    "avg_dk": 12.8,
+    "avg_e_dk": 15.1
+   }
+  },
+  "partial": false,
+  "games_left": 0,
+  "goalie": {
+   "n": 8,
+   "started": 8,
+   "dk_mae": 9.6
+  },
+  "top_calls": [
+   {
+    "name": "Cutter Gauthier",
+    "team": "ANA",
+    "grade": "A+",
+    "p_goal": 0.4972,
+    "g": 1,
+    "sog": 7,
+    "dk": 27.0
+   },
+   {
+    "name": "Tage Thompson",
+    "team": "BUF",
+    "grade": "A+",
+    "p_goal": 0.4908,
+    "g": 0,
+    "sog": 1,
+    "dk": 1.5
+   },
+   {
+    "name": "Jack Quinn",
+    "team": "BUF",
+    "grade": "A+",
+    "p_goal": 0.4095,
+    "g": 0,
+    "sog": 0,
+    "dk": 10.0
+   },
+   {
+    "name": "Jiri Kulich",
+    "team": "BUF",
+    "grade": "A",
+    "p_goal": 0.3778,
+    "g": 0,
+    "sog": 1,
+    "dk": 9.1
+   },
+   {
+    "name": "Beckett Sennecke",
+    "team": "ANA",
+    "grade": "A",
+    "p_goal": 0.3715,
+    "g": 1,
+    "sog": 4,
+    "dk": 15.8
+   },
+   {
+    "name": "Jimmy Snuggerud",
+    "team": "STL",
+    "grade": "A",
+    "p_goal": 0.3508,
+    "g": 2,
+    "sog": 5,
+    "dk": 36.8
+   },
+   {
+    "name": "Mikael Granlund",
+    "team": "ANA",
+    "grade": "A",
+    "p_goal": 0.3301,
+    "g": 1,
+    "sog": 1,
+    "dk": 23.2
+   }
+  ],
+  "preseason": false
+ }
 }
