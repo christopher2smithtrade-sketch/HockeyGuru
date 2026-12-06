@@ -2,7 +2,7 @@
  "date": "2026-12-05",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-06T01:27:14",
+ "logged_at": "2026-12-06T01:54:42",
  "games": [
   {
    "game_id": 2026020464,
@@ -7746,7 +7746,7 @@
    "team": "DAL",
    "opp": "VAN",
    "game_id": 2026020475,
-   "grade": "OUT",
+   "grade": "B+",
    "composite": 31.2,
    "p_goal": 0.3221,
    "e_sog": 2.17,
@@ -8136,7 +8136,7 @@
    "team": "VAN",
    "opp": "DAL",
    "game_id": 2026020475,
-   "grade": "OUT",
+   "grade": "D",
    "composite": 5.5,
    "p_goal": 0.0952,
    "e_sog": 1.14,
