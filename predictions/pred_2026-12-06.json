@@ -2,7 +2,7 @@
  "date": "2026-12-06",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-06T22:29:06",
+ "logged_at": "2026-12-07T01:35:27",
  "games": [
   {
    "game_id": 2026020476,
@@ -4348,18 +4348,18 @@
    "main": true
   },
   {
-   "pid": "8478916",
-   "name": "Joey Daccord",
+   "pid": "8483668",
+   "name": "Nikke Kokko",
    "pos": "G",
    "team": "SEA",
    "opp": "BUF",
    "game_id": 2026020481,
    "grade": "D",
-   "status": "Projected",
-   "dk": 8.45,
+   "status": "Backup",
+   "dk": 8.28,
    "p_win": 0.4,
    "e_saves": 24.8,
-   "e_ga": 3.38,
+   "e_ga": 3.41,
    "main": true
   },
   {
@@ -4588,18 +4588,18 @@
    "main": true
   },
   {
-   "pid": "8483668",
-   "name": "Nikke Kokko",
+   "pid": "8478916",
+   "name": "Joey Daccord",
    "pos": "G",
    "team": "SEA",
    "opp": "BUF",
    "game_id": 2026020481,
    "grade": "D",
-   "status": "Backup",
-   "dk": 8.28,
+   "status": "Projected",
+   "dk": 8.45,
    "p_win": 0.4,
    "e_saves": 24.8,
-   "e_ga": 3.41,
+   "e_ga": 3.38,
    "main": true
   },
   {
