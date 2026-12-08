@@ -3399,5 +3399,171 @@
    "e_ga": 3.98,
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-07",
+  "matched": 40,
+  "scratched": 5,
+  "brier": 0.1169,
+  "sog_mae": 0.81,
+  "dk_mae": 4.0,
+  "hit_rate": 0.15,
+  "avg_p": 0.165,
+  "tiers": {
+   "D": {
+    "n": 23,
+    "p_sum": 1.6659000000000002,
+    "hits": 2,
+    "sog": 15.0,
+    "e_sog": 20.67,
+    "dk": 83.39999999999998,
+    "e_dk": 98.27000000000001,
+    "hit_rate": 0.087,
+    "avg_p": 0.072,
+    "avg_sog": 0.65,
+    "avg_e_sog": 0.9,
+    "avg_dk": 3.6,
+    "avg_e_dk": 4.3
+   },
+   "C": {
+    "n": 5,
+    "p_sum": 1.0194,
+    "hits": 0,
+    "sog": 8.0,
+    "e_sog": 8.68,
+    "dk": 24.6,
+    "e_dk": 31.450000000000003,
+    "hit_rate": 0.0,
+    "avg_p": 0.204,
+    "avg_sog": 1.6,
+    "avg_e_sog": 1.74,
+    "avg_dk": 4.9,
+    "avg_e_dk": 6.3
+   },
+   "B": {
+    "n": 4,
+    "p_sum": 1.0079,
+    "hits": 1,
+    "sog": 6.0,
+    "e_sog": 7.67,
+    "dk": 33.8,
+    "e_dk": 30.74,
+    "hit_rate": 0.25,
+    "avg_p": 0.252,
+    "avg_sog": 1.5,
+    "avg_e_sog": 1.92,
+    "avg_dk": 8.4,
+    "avg_e_dk": 7.7
+   },
+   "A": {
+    "n": 3,
+    "p_sum": 1.0474999999999999,
+    "hits": 0,
+    "sog": 0.0,
+    "e_sog": 7.25,
+    "dk": 14.5,
+    "e_dk": 32.69,
+    "hit_rate": 0.0,
+    "avg_p": 0.349,
+    "avg_sog": 0.0,
+    "avg_e_sog": 2.42,
+    "avg_dk": 4.8,
+    "avg_e_dk": 10.9
+   },
+   "A+": {
+    "n": 3,
+    "p_sum": 1.235,
+    "hits": 2,
+    "sog": 6.0,
+    "e_sog": 8.91,
+    "dk": 42.3,
+    "e_dk": 38.78,
+    "hit_rate": 0.667,
+    "avg_p": 0.412,
+    "avg_sog": 2.0,
+    "avg_e_sog": 2.97,
+    "avg_dk": 14.1,
+    "avg_e_dk": 12.9
+   },
+   "B+": {
+    "n": 2,
+    "p_sum": 0.6083000000000001,
+    "hits": 1,
+    "sog": 6.0,
+    "e_sog": 5.109999999999999,
+    "dk": 23.8,
+    "e_dk": 21.84,
+    "hit_rate": 0.5,
+    "avg_p": 0.304,
+    "avg_sog": 3.0,
+    "avg_e_sog": 2.55,
+    "avg_dk": 11.9,
+    "avg_e_dk": 10.9
+   }
+  },
+  "partial": false,
+  "games_left": 0,
+  "goalie": {
+   "n": 2,
+   "started": 2,
+   "dk_mae": 3.1
+  },
+  "top_calls": [
+   {
+    "name": "Ryan Leonard",
+    "team": "WSH",
+    "grade": "A+",
+    "p_goal": 0.4293,
+    "g": 1,
+    "sog": 2,
+    "dk": 16.5
+   },
+   {
+    "name": "Alex Tuch",
+    "team": "WSH",
+    "grade": "A+",
+    "p_goal": 0.4148,
+    "g": 0,
+    "sog": 2,
+    "dk": 14.3
+   },
+   {
+    "name": "Boone Jenner",
+    "team": "WSH",
+    "grade": "A+",
+    "p_goal": 0.3909,
+    "g": 1,
+    "sog": 2,
+    "dk": 11.5
+   },
+   {
+    "name": "Pierre-Luc Dubois",
+    "team": "WSH",
+    "grade": "A",
+    "p_goal": 0.3574,
+    "g": 0,
+    "sog": 0,
+    "dk": 2.6
+   },
+   {
+    "name": "Aliaksei Protas",
+    "team": "WSH",
+    "grade": "A",
+    "p_goal": 0.3503,
+    "g": 0,
+    "sog": 0,
+    "dk": 5.0
+   },
+   {
+    "name": "Tom Wilson",
+    "team": "WSH",
+    "grade": "A",
+    "p_goal": 0.3398,
+    "g": 0,
+    "sog": 0,
+    "dk": 6.9
+   }
+  ],
+  "preseason": false
+ }
 }
