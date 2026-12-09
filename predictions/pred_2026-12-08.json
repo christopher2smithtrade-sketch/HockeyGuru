@@ -2,7 +2,7 @@
  "date": "2026-12-08",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-09T00:58:40",
+ "logged_at": "2026-12-09T01:19:56",
  "games": [
   {
    "game_id": 2026020486,
@@ -6313,7 +6313,7 @@
    "team": "SEA",
    "opp": "SJS",
    "game_id": 2026020495,
-   "grade": "B+",
+   "grade": "OUT",
    "composite": 31.1,
    "p_goal": 0.3144,
    "e_sog": 2.4,
