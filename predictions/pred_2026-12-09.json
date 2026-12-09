@@ -2,7 +2,7 @@
  "date": "2026-12-09",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-09T05:08:31",
+ "logged_at": "2026-12-09T06:43:49",
  "games": [
   {
    "game_id": 2026020496,
@@ -496,7 +496,7 @@
    "team": "NJD",
    "opp": "DET",
    "game_id": 2026020496,
-   "grade": "OUT",
+   "grade": "C",
    "composite": 19.4,
    "p_goal": 0.2236,
    "e_sog": 1.5,
@@ -1261,7 +1261,7 @@
    "team": "TOR",
    "opp": "DAL",
    "game_id": 2026020497,
-   "grade": "OUT",
+   "grade": "D",
    "composite": 4.7,
    "p_goal": 0.0939,
    "e_sog": 0.93,
