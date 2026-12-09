@@ -7551,5 +7551,189 @@
    "e_ga": 3.57,
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-08",
+  "matched": 417,
+  "scratched": 58,
+  "brier": 0.1326,
+  "sog_mae": 1.16,
+  "dk_mae": 4.9,
+  "hit_rate": 0.173,
+  "avg_p": 0.138,
+  "tiers": {
+   "C": {
+    "n": 63,
+    "p_sum": 12.588999999999999,
+    "hits": 16,
+    "sog": 98.0,
+    "e_sog": 110.33999999999996,
+    "dk": 469.40000000000015,
+    "e_dk": 436.75000000000017,
+    "hit_rate": 0.254,
+    "avg_p": 0.2,
+    "avg_sog": 1.56,
+    "avg_e_sog": 1.75,
+    "avg_dk": 7.5,
+    "avg_e_dk": 6.9
+   },
+   "D": {
+    "n": 277,
+    "p_sum": 22.674999999999983,
+    "hits": 30,
+    "sog": 298.0,
+    "e_sog": 288.46,
+    "dk": 1383.9999999999986,
+    "e_dk": 1317.0999999999985,
+    "hit_rate": 0.108,
+    "avg_p": 0.082,
+    "avg_sog": 1.08,
+    "avg_e_sog": 1.04,
+    "avg_dk": 5.0,
+    "avg_e_dk": 4.8
+   },
+   "B+": {
+    "n": 25,
+    "p_sum": 7.487,
+    "hits": 11,
+    "sog": 55.0,
+    "e_sog": 61.74000000000001,
+    "dk": 287.3,
+    "e_dk": 259.11000000000007,
+    "hit_rate": 0.44,
+    "avg_p": 0.299,
+    "avg_sog": 2.2,
+    "avg_e_sog": 2.47,
+    "avg_dk": 11.5,
+    "avg_e_dk": 10.4
+   },
+   "B": {
+    "n": 36,
+    "p_sum": 9.065400000000002,
+    "hits": 8,
+    "sog": 77.0,
+    "e_sog": 79.19,
+    "dk": 372.6,
+    "e_dk": 327.60999999999996,
+    "hit_rate": 0.222,
+    "avg_p": 0.252,
+    "avg_sog": 2.14,
+    "avg_e_sog": 2.2,
+    "avg_dk": 10.4,
+    "avg_e_dk": 9.1
+   },
+   "A+": {
+    "n": 2,
+    "p_sum": 0.7912,
+    "hits": 1,
+    "sog": 4.0,
+    "e_sog": 6.91,
+    "dk": 14.5,
+    "e_dk": 26.59,
+    "hit_rate": 0.5,
+    "avg_p": 0.396,
+    "avg_sog": 2.0,
+    "avg_e_sog": 3.46,
+    "avg_dk": 7.2,
+    "avg_e_dk": 13.3
+   },
+   "A": {
+    "n": 14,
+    "p_sum": 4.8226,
+    "hits": 6,
+    "sog": 42.0,
+    "e_sog": 41.36,
+    "dk": 148.8,
+    "e_dk": 167.4,
+    "hit_rate": 0.429,
+    "avg_p": 0.344,
+    "avg_sog": 3.0,
+    "avg_e_sog": 2.95,
+    "avg_dk": 10.6,
+    "avg_e_dk": 12.0
+   }
+  },
+  "partial": false,
+  "games_left": 0,
+  "goalie": {
+   "n": 20,
+   "started": 20,
+   "dk_mae": 10.4
+  },
+  "top_calls": [
+   {
+    "name": "Kyle Connor",
+    "team": "WPG",
+    "grade": "A+",
+    "p_goal": 0.3966,
+    "g": 1,
+    "sog": 2,
+    "dk": 11.5
+   },
+   {
+    "name": "Cutter Gauthier",
+    "team": "ANA",
+    "grade": "A+",
+    "p_goal": 0.3946,
+    "g": 0,
+    "sog": 2,
+    "dk": 3.0
+   },
+   {
+    "name": "Rickard Rakell",
+    "team": "PIT",
+    "grade": "A",
+    "p_goal": 0.3686,
+    "g": 0,
+    "sog": 2,
+    "dk": 3.0
+   },
+   {
+    "name": "Andrei Svechnikov",
+    "team": "CAR",
+    "grade": "A",
+    "p_goal": 0.3653,
+    "g": 1,
+    "sog": 6,
+    "dk": 20.5
+   },
+   {
+    "name": "Leon Draisaitl",
+    "team": "EDM",
+    "grade": "A",
+    "p_goal": 0.3546,
+    "g": 0,
+    "sog": 2,
+    "dk": 9.3
+   },
+   {
+    "name": "Sidney Crosby",
+    "team": "PIT",
+    "grade": "A",
+    "p_goal": 0.351,
+    "g": 0,
+    "sog": 1,
+    "dk": 2.8
+   },
+   {
+    "name": "Matty Beniers",
+    "team": "SEA",
+    "grade": "A",
+    "p_goal": 0.3485,
+    "g": 1,
+    "sog": 2,
+    "dk": 12.8
+   },
+   {
+    "name": "Jackson Blake",
+    "team": "CAR",
+    "grade": "A",
+    "p_goal": 0.3471,
+    "g": 1,
+    "sog": 1,
+    "dk": 10.0
+   }
+  ],
+  "preseason": false
+ }
 }
