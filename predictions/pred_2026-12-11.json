@@ -2,7 +2,7 @@
  "date": "2026-12-11",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-11T11:36:58",
+ "logged_at": "2026-12-12T04:18:06",
  "games": [
   {
    "game_id": 2026020510,
@@ -481,6 +481,22 @@
    "main": true
   },
   {
+   "pid": "8480802",
+   "name": "Ryan McLeod",
+   "pos": "C",
+   "team": "NYR",
+   "opp": "DET",
+   "game_id": 2026020510,
+   "grade": "D",
+   "composite": 6.6,
+   "p_goal": 0.1108,
+   "e_sog": 1.0,
+   "dk": 5.54,
+   "pp_unit": "PP2",
+   "main": true,
+   "late": true
+  },
+  {
    "pid": "8476468",
    "name": "J.T. Miller",
    "pos": "C",
@@ -631,6 +647,22 @@
    "main": true
   },
   {
+   "pid": "8481743",
+   "name": "Marc Del Gaizo",
+   "pos": "D",
+   "team": "NYR",
+   "opp": "DET",
+   "game_id": 2026020510,
+   "grade": "D",
+   "composite": 3.0,
+   "p_goal": 0.0676,
+   "e_sog": 1.25,
+   "dk": 6.08,
+   "pp_unit": "PP2",
+   "main": true,
+   "late": true
+  },
+  {
    "pid": "8480434",
    "name": "Sean Durzi",
    "pos": "D",
@@ -717,21 +749,6 @@
    "p_goal": 0.0393,
    "e_sog": 0.71,
    "dk": 3.97,
-   "pp_unit": "",
-   "main": true
-  },
-  {
-   "pid": "8482073",
-   "name": "Braden Schneider",
-   "pos": "D",
-   "team": "NYR",
-   "opp": "DET",
-   "game_id": 2026020510,
-   "grade": "D",
-   "composite": -7.5,
-   "p_goal": 0.0,
-   "e_sog": 0.0,
-   "dk": 0.47,
    "pp_unit": "",
    "main": true
   },
@@ -1332,21 +1349,6 @@
    "p_goal": 0.0318,
    "e_sog": 0.81,
    "dk": 4.72,
-   "pp_unit": "",
-   "main": true
-  },
-  {
-   "pid": "8484148",
-   "name": "Oliver Bonk",
-   "pos": "D",
-   "team": "PHI",
-   "opp": "CGY",
-   "game_id": 2026020511,
-   "grade": "D",
-   "composite": 0.5,
-   "p_goal": 0.0529,
-   "e_sog": 0.92,
-   "dk": 7.15,
    "pp_unit": "",
    "main": true
   },
