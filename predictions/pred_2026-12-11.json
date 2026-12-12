@@ -3047,5 +3047,147 @@
    "e_ga": 3.07,
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-11",
+  "matched": 162,
+  "scratched": 20,
+  "brier": 0.1081,
+  "sog_mae": 1.06,
+  "dk_mae": 5.2,
+  "hit_rate": 0.136,
+  "avg_p": 0.139,
+  "tiers": {
+   "B+": {
+    "n": 7,
+    "p_sum": 2.0582,
+    "hits": 3,
+    "sog": 20.0,
+    "e_sog": 18.51,
+    "dk": 100.4,
+    "e_dk": 73.86,
+    "hit_rate": 0.429,
+    "avg_p": 0.294,
+    "avg_sog": 2.86,
+    "avg_e_sog": 2.64,
+    "avg_dk": 14.3,
+    "avg_e_dk": 10.6
+   },
+   "C": {
+    "n": 29,
+    "p_sum": 5.6935,
+    "hits": 3,
+    "sog": 54.0,
+    "e_sog": 52.58,
+    "dk": 158.0,
+    "e_dk": 204.28000000000003,
+    "hit_rate": 0.103,
+    "avg_p": 0.196,
+    "avg_sog": 1.86,
+    "avg_e_sog": 1.81,
+    "avg_dk": 5.4,
+    "avg_e_dk": 7.0
+   },
+   "D": {
+    "n": 105,
+    "p_sum": 9.142399999999999,
+    "hits": 8,
+    "sog": 121.0,
+    "e_sog": 115.46000000000001,
+    "dk": 510.1000000000003,
+    "e_dk": 529.4799999999999,
+    "hit_rate": 0.076,
+    "avg_p": 0.087,
+    "avg_sog": 1.15,
+    "avg_e_sog": 1.1,
+    "avg_dk": 4.9,
+    "avg_e_dk": 5.0
+   },
+   "A": {
+    "n": 5,
+    "p_sum": 1.6601,
+    "hits": 3,
+    "sog": 16.0,
+    "e_sog": 16.03,
+    "dk": 66.4,
+    "e_dk": 57.019999999999996,
+    "hit_rate": 0.6,
+    "avg_p": 0.332,
+    "avg_sog": 3.2,
+    "avg_e_sog": 3.21,
+    "avg_dk": 13.3,
+    "avg_e_dk": 11.4
+   },
+   "B": {
+    "n": 16,
+    "p_sum": 3.9881999999999995,
+    "hits": 5,
+    "sog": 37.0,
+    "e_sog": 33.74,
+    "dk": 203.20000000000005,
+    "e_dk": 134.01000000000002,
+    "hit_rate": 0.312,
+    "avg_p": 0.249,
+    "avg_sog": 2.31,
+    "avg_e_sog": 2.11,
+    "avg_dk": 12.7,
+    "avg_e_dk": 8.4
+   }
+  },
+  "partial": false,
+  "games_left": 0,
+  "goalie": {
+   "n": 8,
+   "started": 8,
+   "dk_mae": 7.7
+  },
+  "top_calls": [
+   {
+    "name": "Alex DeBrincat",
+    "team": "DET",
+    "grade": "A",
+    "p_goal": 0.3448,
+    "g": 1,
+    "sog": 8,
+    "dk": 24.8
+   },
+   {
+    "name": "Andrei Svechnikov",
+    "team": "CAR",
+    "grade": "A",
+    "p_goal": 0.341,
+    "g": 1,
+    "sog": 3,
+    "dk": 14.3
+   },
+   {
+    "name": "Alex Laferriere",
+    "team": "LAK",
+    "grade": "A",
+    "p_goal": 0.3272,
+    "g": 1,
+    "sog": 3,
+    "dk": 18.0
+   },
+   {
+    "name": "Logan Stankoven",
+    "team": "CAR",
+    "grade": "A",
+    "p_goal": 0.3243,
+    "g": 0,
+    "sog": 1,
+    "dk": 1.5
+   },
+   {
+    "name": "Jackson Blake",
+    "team": "CAR",
+    "grade": "A",
+    "p_goal": 0.3228,
+    "g": 0,
+    "sog": 1,
+    "dk": 7.8
+   }
+  ],
+  "preseason": false
+ }
 }
