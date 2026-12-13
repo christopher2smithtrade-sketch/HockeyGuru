@@ -2,7 +2,7 @@
  "date": "2026-12-13",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-13T08:13:03",
+ "logged_at": "2026-12-13T08:34:30",
  "games": [
   {
    "game_id": 2026020527,
@@ -1042,7 +1042,7 @@
    "team": "NYR",
    "opp": "CBJ",
    "game_id": 2026020528,
-   "grade": "D",
+   "grade": "OUT",
    "composite": -7.5,
    "p_goal": 0.0,
    "e_sog": 0.0,
@@ -2002,7 +2002,7 @@
    "team": "TOR",
    "opp": "ANA",
    "game_id": 2026020529,
-   "grade": "D",
+   "grade": "OUT",
    "composite": 9.9,
    "p_goal": 0.1411,
    "e_sog": 1.1,
