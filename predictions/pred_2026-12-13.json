@@ -3196,5 +3196,153 @@
    "e_ga": 3.27,
    "main": false
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-13",
+  "matched": 168,
+  "scratched": 25,
+  "brier": 0.0979,
+  "sog_mae": 1.05,
+  "dk_mae": 4.4,
+  "hit_rate": 0.131,
+  "avg_p": 0.129,
+  "tiers": {
+   "B": {
+    "n": 14,
+    "p_sum": 3.4089,
+    "hits": 3,
+    "sog": 30.0,
+    "e_sog": 30.31,
+    "dk": 113.89999999999999,
+    "e_dk": 125.11999999999999,
+    "hit_rate": 0.214,
+    "avg_p": 0.243,
+    "avg_sog": 2.14,
+    "avg_e_sog": 2.17,
+    "avg_dk": 8.1,
+    "avg_e_dk": 8.9
+   },
+   "D": {
+    "n": 122,
+    "p_sum": 10.158099999999997,
+    "hits": 6,
+    "sog": 118.0,
+    "e_sog": 124.05000000000004,
+    "dk": 459.2000000000002,
+    "e_dk": 573.9199999999998,
+    "hit_rate": 0.049,
+    "avg_p": 0.083,
+    "avg_sog": 0.97,
+    "avg_e_sog": 1.02,
+    "avg_dk": 3.8,
+    "avg_e_dk": 4.7
+   },
+   "C": {
+    "n": 17,
+    "p_sum": 3.3952999999999993,
+    "hits": 6,
+    "sog": 25.0,
+    "e_sog": 29.990000000000002,
+    "dk": 121.89999999999999,
+    "e_dk": 114.24,
+    "hit_rate": 0.353,
+    "avg_p": 0.2,
+    "avg_sog": 1.47,
+    "avg_e_sog": 1.76,
+    "avg_dk": 7.2,
+    "avg_e_dk": 6.7
+   },
+   "B+": {
+    "n": 11,
+    "p_sum": 3.3065999999999995,
+    "hits": 4,
+    "sog": 28.0,
+    "e_sog": 27.060000000000002,
+    "dk": 107.89999999999999,
+    "e_dk": 112.75999999999999,
+    "hit_rate": 0.364,
+    "avg_p": 0.301,
+    "avg_sog": 2.55,
+    "avg_e_sog": 2.46,
+    "avg_dk": 9.8,
+    "avg_e_dk": 10.3
+   },
+   "A": {
+    "n": 3,
+    "p_sum": 1.0303,
+    "hits": 2,
+    "sog": 7.0,
+    "e_sog": 9.6,
+    "dk": 41.8,
+    "e_dk": 36.33,
+    "hit_rate": 0.667,
+    "avg_p": 0.343,
+    "avg_sog": 2.33,
+    "avg_e_sog": 3.2,
+    "avg_dk": 13.9,
+    "avg_e_dk": 12.1
+   },
+   "A+": {
+    "n": 1,
+    "p_sum": 0.4162,
+    "hits": 1,
+    "sog": 3.0,
+    "e_sog": 3.47,
+    "dk": 19.3,
+    "e_dk": 12.94,
+    "hit_rate": 1.0,
+    "avg_p": 0.416,
+    "avg_sog": 3.0,
+    "avg_e_sog": 3.47,
+    "avg_dk": 19.3,
+    "avg_e_dk": 12.9
+   }
+  },
+  "partial": false,
+  "games_left": 0,
+  "goalie": {
+   "n": 8,
+   "started": 2,
+   "dk_mae": 1.1
+  },
+  "top_calls": [
+   {
+    "name": "Cutter Gauthier",
+    "team": "ANA",
+    "grade": "A+",
+    "p_goal": 0.4162,
+    "g": 1,
+    "sog": 3,
+    "dk": 19.3
+   },
+   {
+    "name": "Auston Matthews",
+    "team": "TOR",
+    "grade": "A",
+    "p_goal": 0.3486,
+    "g": 1,
+    "sog": 5,
+    "dk": 20.3
+   },
+   {
+    "name": "Andrei Svechnikov",
+    "team": "CAR",
+    "grade": "A",
+    "p_goal": 0.3453,
+    "g": 0,
+    "sog": 1,
+    "dk": 6.5
+   },
+   {
+    "name": "Logan Stankoven",
+    "team": "CAR",
+    "grade": "A",
+    "p_goal": 0.3364,
+    "g": 1,
+    "sog": 1,
+    "dk": 15.0
+   }
+  ],
+  "preseason": false
+ }
 }
