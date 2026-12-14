@@ -2,7 +2,7 @@
  "date": "2026-12-14",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-14T05:55:05",
+ "logged_at": "2026-12-14T08:46:21",
  "games": [
   {
    "game_id": 2026020531,
@@ -2564,10 +2564,10 @@
    "opp": "COL",
    "game_id": 2026020534,
    "grade": "D",
-   "composite": -7.5,
-   "p_goal": 0.0,
-   "e_sog": 0.0,
-   "dk": 2.13,
+   "composite": 12.6,
+   "p_goal": 0.1651,
+   "e_sog": 1.19,
+   "dk": 4.7,
    "pp_unit": "",
    "main": true
   },
