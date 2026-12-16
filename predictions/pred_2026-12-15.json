@@ -8472,5 +8472,189 @@
    "e_ga": 3.44,
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-15",
+  "matched": 453,
+  "scratched": 61,
+  "brier": 0.1119,
+  "sog_mae": 1.03,
+  "dk_mae": 4.3,
+  "hit_rate": 0.132,
+  "avg_p": 0.136,
+  "tiers": {
+   "A": {
+    "n": 12,
+    "p_sum": 4.0752,
+    "hits": 2,
+    "sog": 32.0,
+    "e_sog": 35.13999999999999,
+    "dk": 92.3,
+    "e_dk": 134.45000000000002,
+    "hit_rate": 0.167,
+    "avg_p": 0.34,
+    "avg_sog": 2.67,
+    "avg_e_sog": 2.93,
+    "avg_dk": 7.7,
+    "avg_e_dk": 11.2
+   },
+   "B": {
+    "n": 37,
+    "p_sum": 9.0294,
+    "hits": 5,
+    "sog": 81.0,
+    "e_sog": 80.46,
+    "dk": 285.6,
+    "e_dk": 326.83000000000004,
+    "hit_rate": 0.135,
+    "avg_p": 0.244,
+    "avg_sog": 2.19,
+    "avg_e_sog": 2.17,
+    "avg_dk": 7.7,
+    "avg_e_dk": 8.8
+   },
+   "D": {
+    "n": 306,
+    "p_sum": 25.169900000000013,
+    "hits": 29,
+    "sog": 302.0,
+    "e_sog": 313.24000000000024,
+    "dk": 1329.8999999999978,
+    "e_dk": 1443.8500000000008,
+    "hit_rate": 0.095,
+    "avg_p": 0.082,
+    "avg_sog": 0.99,
+    "avg_e_sog": 1.02,
+    "avg_dk": 4.3,
+    "avg_e_dk": 4.7
+   },
+   "C": {
+    "n": 72,
+    "p_sum": 14.487400000000001,
+    "hits": 14,
+    "sog": 130.0,
+    "e_sog": 131.25999999999996,
+    "dk": 552.2000000000003,
+    "e_dk": 531.3100000000001,
+    "hit_rate": 0.194,
+    "avg_p": 0.201,
+    "avg_sog": 1.81,
+    "avg_e_sog": 1.82,
+    "avg_dk": 7.7,
+    "avg_e_dk": 7.4
+   },
+   "B+": {
+    "n": 18,
+    "p_sum": 5.424799999999999,
+    "hits": 9,
+    "sog": 43.0,
+    "e_sog": 45.650000000000006,
+    "dk": 215.9,
+    "e_dk": 189.64000000000001,
+    "hit_rate": 0.5,
+    "avg_p": 0.301,
+    "avg_sog": 2.39,
+    "avg_e_sog": 2.54,
+    "avg_dk": 12.0,
+    "avg_e_dk": 10.5
+   },
+   "A+": {
+    "n": 8,
+    "p_sum": 3.2009,
+    "hits": 1,
+    "sog": 28.0,
+    "e_sog": 29.400000000000006,
+    "dk": 84.1,
+    "e_dk": 117.17,
+    "hit_rate": 0.125,
+    "avg_p": 0.4,
+    "avg_sog": 3.5,
+    "avg_e_sog": 3.68,
+    "avg_dk": 10.5,
+    "avg_e_dk": 14.6
+   }
+  },
+  "partial": false,
+  "games_left": 0,
+  "goalie": {
+   "n": 22,
+   "started": 19,
+   "dk_mae": 9.0
+  },
+  "top_calls": [
+   {
+    "name": "Wyatt Johnston",
+    "team": "DAL",
+    "grade": "A+",
+    "p_goal": 0.44,
+    "g": 0,
+    "sog": 2,
+    "dk": 3.0
+   },
+   {
+    "name": "Tage Thompson",
+    "team": "BUF",
+    "grade": "A+",
+    "p_goal": 0.4237,
+    "g": 1,
+    "sog": 4,
+    "dk": 14.5
+   },
+   {
+    "name": "Jack Quinn",
+    "team": "BUF",
+    "grade": "A+",
+    "p_goal": 0.4104,
+    "g": 0,
+    "sog": 2,
+    "dk": 8.0
+   },
+   {
+    "name": "Filip Forsberg",
+    "team": "NSH",
+    "grade": "A+",
+    "p_goal": 0.4046,
+    "g": 0,
+    "sog": 6,
+    "dk": 18.3
+   },
+   {
+    "name": "Kyle Connor",
+    "team": "WPG",
+    "grade": "A+",
+    "p_goal": 0.3998,
+    "g": 0,
+    "sog": 3,
+    "dk": 4.5
+   },
+   {
+    "name": "Jason Robertson",
+    "team": "DAL",
+    "grade": "A+",
+    "p_goal": 0.3796,
+    "g": 0,
+    "sog": 5,
+    "dk": 15.5
+   },
+   {
+    "name": "Alex DeBrincat",
+    "team": "DET",
+    "grade": "A+",
+    "p_goal": 0.3781,
+    "g": 0,
+    "sog": 3,
+    "dk": 14.5
+   },
+   {
+    "name": "Steven Stamkos",
+    "team": "NSH",
+    "grade": "A",
+    "p_goal": 0.3719,
+    "g": 0,
+    "sog": 2,
+    "dk": 3.0
+   }
+  ],
+  "preseason": false
+ }
 }
