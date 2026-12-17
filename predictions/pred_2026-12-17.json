@@ -2,7 +2,7 @@
  "date": "2026-12-17",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-17T23:16:12",
+ "logged_at": "2026-12-17T23:38:37",
  "games": [
   {
    "game_id": 2026020551,
@@ -5612,7 +5612,7 @@
    "opp": "PIT",
    "game_id": 2026020554,
    "grade": "D",
-   "status": "Projected",
+   "status": "Confirmed",
    "dk": 10.29,
    "p_win": 0.474,
    "e_saves": 26.7,
@@ -5627,7 +5627,7 @@
    "opp": "CBJ",
    "game_id": 2026020556,
    "grade": "D",
-   "status": "Projected",
+   "status": "Confirmed",
    "dk": 10.22,
    "p_win": 0.369,
    "e_saves": 27.0,
