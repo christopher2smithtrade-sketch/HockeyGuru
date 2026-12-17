@@ -2,7 +2,7 @@
  "date": "2026-12-16",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-17T02:21:34",
+ "logged_at": "2026-12-17T02:50:06",
  "games": [
   {
    "game_id": 2026020547,
@@ -2677,7 +2677,7 @@
    "team": "VGK",
    "opp": "SJS",
    "game_id": 2026020550,
-   "grade": "D",
+   "grade": "OUT",
    "composite": -7.5,
    "p_goal": 0.0,
    "e_sog": 0.0,
@@ -2858,7 +2858,7 @@
    "opp": "SJS",
    "game_id": 2026020550,
    "grade": "C",
-   "status": "Projected",
+   "status": "Confirmed",
    "dk": 11.75,
    "p_win": 0.685,
    "e_saves": 24.3,
