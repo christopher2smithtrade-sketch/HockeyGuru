@@ -2,7 +2,7 @@
  "date": "2026-12-17",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-17T19:22:04",
+ "logged_at": "2026-12-17T19:47:19",
  "games": [
   {
    "game_id": 2026020551,
@@ -211,7 +211,7 @@
    "team": "BOS",
    "opp": "STL",
    "game_id": 2026020551,
-   "grade": "OUT",
+   "grade": "B+",
    "composite": 31.4,
    "p_goal": 0.2914,
    "e_sog": 3.24,
