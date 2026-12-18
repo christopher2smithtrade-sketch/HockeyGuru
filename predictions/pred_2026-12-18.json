@@ -2,7 +2,7 @@
  "date": "2026-12-18",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-18T23:16:44",
+ "logged_at": "2026-12-18T23:42:49",
  "games": [
   {
    "game_id": 2026020560,
@@ -2266,7 +2266,7 @@
    "team": "PIT",
    "opp": "SEA",
    "game_id": 2026020563,
-   "grade": "A",
+   "grade": "OUT",
    "composite": 35.7,
    "p_goal": 0.3475,
    "e_sog": 2.82,
@@ -5657,7 +5657,7 @@
    "opp": "PIT",
    "game_id": 2026020563,
    "grade": "D",
-   "status": "Projected",
+   "status": "Confirmed",
    "dk": 9.73,
    "p_win": 0.369,
    "e_saves": 27.5,
