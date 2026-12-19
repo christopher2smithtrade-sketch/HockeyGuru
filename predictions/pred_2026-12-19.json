@@ -2,7 +2,7 @@
  "date": "2026-12-19",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-19T22:44:32",
+ "logged_at": "2026-12-19T23:35:56",
  "games": [
   {
    "game_id": 2026020567,
@@ -2842,7 +2842,7 @@
    "team": "STL",
    "opp": "WSH",
    "game_id": 2026020571,
-   "grade": "D",
+   "grade": "OUT",
    "composite": 10.7,
    "p_goal": 0.1448,
    "e_sog": 1.23,
@@ -6353,7 +6353,7 @@
    "opp": "WSH",
    "game_id": 2026020571,
    "grade": "C",
-   "status": "Projected",
+   "status": "Confirmed",
    "dk": 10.57,
    "p_win": 0.378,
    "e_saves": 28.1,
