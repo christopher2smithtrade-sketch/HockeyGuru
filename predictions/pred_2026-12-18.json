@@ -2,7 +2,7 @@
  "date": "2026-12-18",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-18T23:42:49",
+ "logged_at": "2026-12-19T01:16:32",
  "games": [
   {
    "game_id": 2026020560,
@@ -5161,7 +5161,7 @@
    "team": "NYI",
    "opp": "VGK",
    "game_id": 2026020566,
-   "grade": "D",
+   "grade": "OUT",
    "composite": 0.8,
    "p_goal": 0.0506,
    "e_sog": 1.07,
