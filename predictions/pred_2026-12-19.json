@@ -2,7 +2,7 @@
  "date": "2026-12-19",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-19T18:52:07",
+ "logged_at": "2026-12-19T19:20:58",
  "games": [
   {
    "game_id": 2026020567,
@@ -2662,7 +2662,7 @@
    "team": "TOR",
    "opp": "TBL",
    "game_id": 2026020570,
-   "grade": "OUT",
+   "grade": "D",
    "composite": 6.5,
    "p_goal": 0.1091,
    "e_sog": 1.04,
