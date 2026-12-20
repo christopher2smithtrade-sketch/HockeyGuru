@@ -6825,5 +6825,189 @@
    "e_ga": 3.27,
    "main": false
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-19",
+  "matched": 365,
+  "scratched": 42,
+  "brier": 0.1087,
+  "sog_mae": 1.02,
+  "dk_mae": 4.4,
+  "hit_rate": 0.134,
+  "avg_p": 0.149,
+  "tiers": {
+   "A": {
+    "n": 9,
+    "p_sum": 3.1494,
+    "hits": 5,
+    "sog": 27.0,
+    "e_sog": 27.28,
+    "dk": 129.39999999999998,
+    "e_dk": 121.58,
+    "hit_rate": 0.556,
+    "avg_p": 0.35,
+    "avg_sog": 3.0,
+    "avg_e_sog": 3.03,
+    "avg_dk": 14.4,
+    "avg_e_dk": 13.5
+   },
+   "B": {
+    "n": 33,
+    "p_sum": 8.0858,
+    "hits": 6,
+    "sog": 68.0,
+    "e_sog": 71.14,
+    "dk": 218.5,
+    "e_dk": 286.68,
+    "hit_rate": 0.182,
+    "avg_p": 0.245,
+    "avg_sog": 2.06,
+    "avg_e_sog": 2.16,
+    "avg_dk": 6.6,
+    "avg_e_dk": 8.7
+   },
+   "D": {
+    "n": 228,
+    "p_sum": 20.838700000000003,
+    "hits": 18,
+    "sog": 235.0,
+    "e_sog": 269.2100000000001,
+    "dk": 958.2999999999992,
+    "e_dk": 1184.8800000000003,
+    "hit_rate": 0.079,
+    "avg_p": 0.091,
+    "avg_sog": 1.03,
+    "avg_e_sog": 1.18,
+    "avg_dk": 4.2,
+    "avg_e_dk": 5.2
+   },
+   "C": {
+    "n": 64,
+    "p_sum": 12.696399999999997,
+    "hits": 11,
+    "sog": 123.0,
+    "e_sog": 119.98999999999998,
+    "dk": 442.40000000000015,
+    "e_dk": 487.3599999999998,
+    "hit_rate": 0.172,
+    "avg_p": 0.198,
+    "avg_sog": 1.92,
+    "avg_e_sog": 1.87,
+    "avg_dk": 6.9,
+    "avg_e_dk": 7.6
+   },
+   "B+": {
+    "n": 27,
+    "p_sum": 8.0057,
+    "hits": 8,
+    "sog": 68.0,
+    "e_sog": 70.31000000000002,
+    "dk": 300.0,
+    "e_dk": 282.69,
+    "hit_rate": 0.296,
+    "avg_p": 0.297,
+    "avg_sog": 2.52,
+    "avg_e_sog": 2.6,
+    "avg_dk": 11.1,
+    "avg_e_dk": 10.5
+   },
+   "A+": {
+    "n": 4,
+    "p_sum": 1.7418,
+    "hits": 1,
+    "sog": 16.0,
+    "e_sog": 13.239999999999998,
+    "dk": 68.3,
+    "e_dk": 61.71,
+    "hit_rate": 0.25,
+    "avg_p": 0.435,
+    "avg_sog": 4.0,
+    "avg_e_sog": 3.31,
+    "avg_dk": 17.1,
+    "avg_e_dk": 15.4
+   }
+  },
+  "partial": false,
+  "games_left": 0,
+  "goalie": {
+   "n": 18,
+   "started": 18,
+   "dk_mae": 7.4
+  },
+  "top_calls": [
+   {
+    "name": "Leon Draisaitl",
+    "team": "EDM",
+    "grade": "A+",
+    "p_goal": 0.4527,
+    "g": 0,
+    "sog": 5,
+    "dk": 21.8
+   },
+   {
+    "name": "Wyatt Johnston",
+    "team": "DAL",
+    "grade": "A+",
+    "p_goal": 0.4451,
+    "g": 2,
+    "sog": 3,
+    "dk": 21.5
+   },
+   {
+    "name": "Macklin Celebrini",
+    "team": "SJS",
+    "grade": "A+",
+    "p_goal": 0.4225,
+    "g": 0,
+    "sog": 3,
+    "dk": 9.5
+   },
+   {
+    "name": "Jason Robertson",
+    "team": "DAL",
+    "grade": "A+",
+    "p_goal": 0.4215,
+    "g": 0,
+    "sog": 5,
+    "dk": 15.5
+   },
+   {
+    "name": "Mikko Rantanen",
+    "team": "DAL",
+    "grade": "A",
+    "p_goal": 0.3794,
+    "g": 0,
+    "sog": 1,
+    "dk": 1.5
+   },
+   {
+    "name": "Jake Guentzel",
+    "team": "TBL",
+    "grade": "A",
+    "p_goal": 0.377,
+    "g": 1,
+    "sog": 3,
+    "dk": 13.0
+   },
+   {
+    "name": "Will Smith",
+    "team": "SJS",
+    "grade": "A",
+    "p_goal": 0.3765,
+    "g": 0,
+    "sog": 2,
+    "dk": 8.0
+   },
+   {
+    "name": "Nikita Kucherov",
+    "team": "TBL",
+    "grade": "A",
+    "p_goal": 0.3627,
+    "g": 2,
+    "sog": 6,
+    "dk": 37.0
+   }
+  ],
+  "preseason": false
+ }
 }
