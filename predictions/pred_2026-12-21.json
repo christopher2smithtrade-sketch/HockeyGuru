@@ -2,7 +2,7 @@
  "date": "2026-12-21",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-21T22:16:23",
+ "logged_at": "2026-12-21T22:40:11",
  "games": [
   {
    "game_id": 2026020585,
@@ -824,7 +824,7 @@
    "team": "FLA",
    "opp": "STL",
    "game_id": 2026020586,
-   "grade": "D",
+   "grade": "OUT",
    "composite": 9.4,
    "p_goal": 0.1373,
    "e_sog": 1.07,
@@ -1859,7 +1859,7 @@
    "team": "PHI",
    "opp": "CBJ",
    "game_id": 2026020587,
-   "grade": "D",
+   "grade": "OUT",
    "composite": 2.5,
    "p_goal": 0.0801,
    "e_sog": 0.65,
