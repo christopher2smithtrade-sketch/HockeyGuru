@@ -2,7 +2,7 @@
  "date": "2026-12-20",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-20T23:33:49",
+ "logged_at": "2026-12-21T01:15:13",
  "games": [
   {
    "game_id": 2026020577,
@@ -6468,18 +6468,18 @@
    "main": false
   },
   {
-   "pid": "8478024",
-   "name": "Ville Husso",
+   "pid": "8480843",
+   "name": "Lukas Dostal",
    "pos": "G",
    "team": "ANA",
    "opp": "EDM",
    "game_id": 2026020583,
    "grade": "D",
-   "status": "Projected",
-   "dk": 8.16,
+   "status": "Backup",
+   "dk": 8.25,
    "p_win": 0.437,
    "e_saves": 24.0,
-   "e_ga": 3.34,
+   "e_ga": 3.32,
    "main": true
   },
   {
@@ -6891,18 +6891,18 @@
    "main": false
   },
   {
-   "pid": "8480843",
-   "name": "Lukas Dostal",
+   "pid": "8478024",
+   "name": "Ville Husso",
    "pos": "G",
    "team": "ANA",
    "opp": "EDM",
    "game_id": 2026020583,
    "grade": "D",
-   "status": "Backup",
-   "dk": 8.25,
+   "status": "Projected",
+   "dk": 8.16,
    "p_win": 0.437,
    "e_saves": 24.0,
-   "e_ga": 3.32,
+   "e_ga": 3.34,
    "main": true
   },
   {
