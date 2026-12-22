@@ -3761,5 +3761,189 @@
    "e_ga": 2.76,
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-21",
+  "matched": 163,
+  "scratched": 20,
+  "brier": 0.1304,
+  "sog_mae": 1.1,
+  "dk_mae": 4.6,
+  "hit_rate": 0.172,
+  "avg_p": 0.159,
+  "tiers": {
+   "B": {
+    "n": 20,
+    "p_sum": 4.9373000000000005,
+    "hits": 7,
+    "sog": 33.0,
+    "e_sog": 42.06999999999999,
+    "dk": 169.39999999999998,
+    "e_dk": 175.58,
+    "hit_rate": 0.35,
+    "avg_p": 0.247,
+    "avg_sog": 1.65,
+    "avg_e_sog": 2.1,
+    "avg_dk": 8.5,
+    "avg_e_dk": 8.8
+   },
+   "A": {
+    "n": 5,
+    "p_sum": 1.7656999999999998,
+    "hits": 2,
+    "sog": 18.0,
+    "e_sog": 12.52,
+    "dk": 65.0,
+    "e_dk": 56.17,
+    "hit_rate": 0.4,
+    "avg_p": 0.353,
+    "avg_sog": 3.6,
+    "avg_e_sog": 2.5,
+    "avg_dk": 13.0,
+    "avg_e_dk": 11.2
+   },
+   "C": {
+    "n": 24,
+    "p_sum": 4.86,
+    "hits": 8,
+    "sog": 36.0,
+    "e_sog": 41.99,
+    "dk": 188.3,
+    "e_dk": 172.39999999999998,
+    "hit_rate": 0.333,
+    "avg_p": 0.203,
+    "avg_sog": 1.5,
+    "avg_e_sog": 1.75,
+    "avg_dk": 7.8,
+    "avg_e_dk": 7.2
+   },
+   "D": {
+    "n": 100,
+    "p_sum": 9.749399999999998,
+    "hits": 8,
+    "sog": 99.0,
+    "e_sog": 116.43000000000002,
+    "dk": 447.8000000000003,
+    "e_dk": 518.1700000000001,
+    "hit_rate": 0.08,
+    "avg_p": 0.097,
+    "avg_sog": 0.99,
+    "avg_e_sog": 1.16,
+    "avg_dk": 4.5,
+    "avg_e_dk": 5.2
+   },
+   "B+": {
+    "n": 10,
+    "p_sum": 2.9967999999999995,
+    "hits": 1,
+    "sog": 33.0,
+    "e_sog": 22.59,
+    "dk": 96.3,
+    "e_dk": 98.57,
+    "hit_rate": 0.1,
+    "avg_p": 0.3,
+    "avg_sog": 3.3,
+    "avg_e_sog": 2.26,
+    "avg_dk": 9.6,
+    "avg_e_dk": 9.9
+   },
+   "A+": {
+    "n": 4,
+    "p_sum": 1.678,
+    "hits": 2,
+    "sog": 9.0,
+    "e_sog": 11.88,
+    "dk": 44.8,
+    "e_dk": 52.62,
+    "hit_rate": 0.5,
+    "avg_p": 0.419,
+    "avg_sog": 2.25,
+    "avg_e_sog": 2.97,
+    "avg_dk": 11.2,
+    "avg_e_dk": 13.2
+   }
+  },
+  "partial": false,
+  "games_left": 0,
+  "goalie": {
+   "n": 8,
+   "started": 8,
+   "dk_mae": 10.7
+  },
+  "top_calls": [
+   {
+    "name": "Logan Cooley",
+    "team": "UTA",
+    "grade": "A+",
+    "p_goal": 0.4619,
+    "g": 0,
+    "sog": 1,
+    "dk": 7.8
+   },
+   {
+    "name": "Dylan Guenther",
+    "team": "UTA",
+    "grade": "A+",
+    "p_goal": 0.4205,
+    "g": 1,
+    "sog": 5,
+    "dk": 19.0
+   },
+   {
+    "name": "Sam Reinhart",
+    "team": "FLA",
+    "grade": "A+",
+    "p_goal": 0.4046,
+    "g": 1,
+    "sog": 1,
+    "dk": 10.0
+   },
+   {
+    "name": "Brady Tkachuk",
+    "team": "FLA",
+    "grade": "A+",
+    "p_goal": 0.391,
+    "g": 0,
+    "sog": 2,
+    "dk": 8.0
+   },
+   {
+    "name": "Nick Schmaltz",
+    "team": "UTA",
+    "grade": "A",
+    "p_goal": 0.3738,
+    "g": 0,
+    "sog": 1,
+    "dk": 1.5
+   },
+   {
+    "name": "Carter Verhaeghe",
+    "team": "FLA",
+    "grade": "A",
+    "p_goal": 0.3705,
+    "g": 1,
+    "sog": 4,
+    "dk": 14.5
+   },
+   {
+    "name": "Sam Bennett",
+    "team": "FLA",
+    "grade": "A",
+    "p_goal": 0.3455,
+    "g": 0,
+    "sog": 6,
+    "dk": 22.0
+   },
+   {
+    "name": "Anton Lundell",
+    "team": "FLA",
+    "grade": "A",
+    "p_goal": 0.3384,
+    "g": 0,
+    "sog": 2,
+    "dk": 3.0
+   }
+  ],
+  "preseason": false
+ }
 }
