@@ -2,7 +2,7 @@
  "date": "2026-12-27",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-27T17:32:08",
+ "logged_at": "2026-12-27T19:11:06",
  "games": [
   {
    "game_id": 2026020612,
@@ -4976,7 +4976,7 @@
    "opp": "CHI",
    "game_id": 2026020612,
    "grade": "D",
-   "status": "Projected",
+   "status": "Confirmed",
    "dk": 10.22,
    "p_win": 0.572,
    "e_saves": 22.1,
@@ -4991,7 +4991,7 @@
    "opp": "MTL",
    "game_id": 2026020615,
    "grade": "D",
-   "status": "Projected",
+   "status": "Confirmed",
    "dk": 9.72,
    "p_win": 0.517,
    "e_saves": 22.5,
