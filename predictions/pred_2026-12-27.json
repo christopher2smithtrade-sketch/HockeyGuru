@@ -2,7 +2,7 @@
  "date": "2026-12-27",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-27T23:25:57",
+ "logged_at": "2026-12-27T23:51:35",
  "games": [
   {
    "game_id": 2026020612,
@@ -5006,7 +5006,7 @@
    "opp": "DAL",
    "game_id": 2026020615,
    "grade": "D",
-   "status": "Projected",
+   "status": "Confirmed",
    "dk": 9.5,
    "p_win": 0.483,
    "e_saves": 22.5,
