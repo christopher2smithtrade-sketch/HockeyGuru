@@ -2,7 +2,7 @@
  "date": "2026-12-26",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-26T23:40:27",
+ "logged_at": "2026-12-27T00:08:33",
  "games": [
   {
    "game_id": 2026020601,
@@ -3529,7 +3529,7 @@
    "team": "DET",
    "opp": "NSH",
    "game_id": 2026020607,
-   "grade": "B",
+   "grade": "OUT",
    "composite": 25.7,
    "p_goal": 0.2629,
    "e_sog": 2.32,
