@@ -5418,5 +5418,189 @@
    "e_ga": 3.01,
    "main": false
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-27",
+  "matched": 282,
+  "scratched": 31,
+  "brier": 0.0941,
+  "sog_mae": 0.94,
+  "dk_mae": 4.3,
+  "hit_rate": 0.113,
+  "avg_p": 0.145,
+  "tiers": {
+   "A": {
+    "n": 8,
+    "p_sum": 2.8541000000000003,
+    "hits": 5,
+    "sog": 21.0,
+    "e_sog": 23.0,
+    "dk": 117.19999999999999,
+    "e_dk": 100.43,
+    "hit_rate": 0.625,
+    "avg_p": 0.357,
+    "avg_sog": 2.62,
+    "avg_e_sog": 2.88,
+    "avg_dk": 14.6,
+    "avg_e_dk": 12.6
+   },
+   "D": {
+    "n": 192,
+    "p_sum": 18.5507,
+    "hits": 14,
+    "sog": 193.0,
+    "e_sog": 226.12000000000006,
+    "dk": 769.3999999999996,
+    "e_dk": 998.4700000000006,
+    "hit_rate": 0.073,
+    "avg_p": 0.097,
+    "avg_sog": 1.01,
+    "avg_e_sog": 1.18,
+    "avg_dk": 4.0,
+    "avg_e_dk": 5.2
+   },
+   "C": {
+    "n": 38,
+    "p_sum": 7.518000000000001,
+    "hits": 5,
+    "sog": 58.0,
+    "e_sog": 68.93,
+    "dk": 224.79999999999995,
+    "e_dk": 284.95,
+    "hit_rate": 0.132,
+    "avg_p": 0.198,
+    "avg_sog": 1.53,
+    "avg_e_sog": 1.81,
+    "avg_dk": 5.9,
+    "avg_e_dk": 7.5
+   },
+   "B": {
+    "n": 30,
+    "p_sum": 7.467,
+    "hits": 6,
+    "sog": 60.0,
+    "e_sog": 67.15,
+    "dk": 223.5,
+    "e_dk": 262.72,
+    "hit_rate": 0.2,
+    "avg_p": 0.249,
+    "avg_sog": 2.0,
+    "avg_e_sog": 2.24,
+    "avg_dk": 7.5,
+    "avg_e_dk": 8.8
+   },
+   "B+": {
+    "n": 10,
+    "p_sum": 2.9032999999999998,
+    "hits": 0,
+    "sog": 27.0,
+    "e_sog": 26.01,
+    "dk": 105.1,
+    "e_dk": 110.0,
+    "hit_rate": 0.0,
+    "avg_p": 0.29,
+    "avg_sog": 2.7,
+    "avg_e_sog": 2.6,
+    "avg_dk": 10.5,
+    "avg_e_dk": 11.0
+   },
+   "A+": {
+    "n": 4,
+    "p_sum": 1.6579,
+    "hits": 2,
+    "sog": 17.0,
+    "e_sog": 13.209999999999999,
+    "dk": 80.89999999999999,
+    "e_dk": 55.720000000000006,
+    "hit_rate": 0.5,
+    "avg_p": 0.414,
+    "avg_sog": 4.25,
+    "avg_e_sog": 3.3,
+    "avg_dk": 20.2,
+    "avg_e_dk": 13.9
+   }
+  },
+  "partial": false,
+  "games_left": 0,
+  "goalie": {
+   "n": 14,
+   "started": 13,
+   "dk_mae": 7.8
+  },
+  "top_calls": [
+   {
+    "name": "Leon Draisaitl",
+    "team": "EDM",
+    "grade": "A+",
+    "p_goal": 0.4367,
+    "g": 0,
+    "sog": 4,
+    "dk": 25.3
+   },
+   {
+    "name": "Wyatt Johnston",
+    "team": "DAL",
+    "grade": "A+",
+    "p_goal": 0.4205,
+    "g": 2,
+    "sog": 7,
+    "dk": 31.8
+   },
+   {
+    "name": "Cutter Gauthier",
+    "team": "ANA",
+    "grade": "A+",
+    "p_goal": 0.4011,
+    "g": 1,
+    "sog": 4,
+    "dk": 19.5
+   },
+   {
+    "name": "Artturi Lehkonen",
+    "team": "COL",
+    "grade": "A+",
+    "p_goal": 0.3996,
+    "g": 0,
+    "sog": 2,
+    "dk": 4.3
+   },
+   {
+    "name": "Brock Nelson",
+    "team": "COL",
+    "grade": "A",
+    "p_goal": 0.3767,
+    "g": 1,
+    "sog": 2,
+    "dk": 17.8
+   },
+   {
+    "name": "Martin Necas",
+    "team": "COL",
+    "grade": "A",
+    "p_goal": 0.3709,
+    "g": 0,
+    "sog": 1,
+    "dk": 7.8
+   },
+   {
+    "name": "Nathan MacKinnon",
+    "team": "COL",
+    "grade": "A",
+    "p_goal": 0.3705,
+    "g": 2,
+    "sog": 4,
+    "dk": 24.3
+   },
+   {
+    "name": "Jimmy Snuggerud",
+    "team": "STL",
+    "grade": "A",
+    "p_goal": 0.3643,
+    "g": 0,
+    "sog": 2,
+    "dk": 5.6
+   }
+  ],
+  "preseason": false
+ }
 }
