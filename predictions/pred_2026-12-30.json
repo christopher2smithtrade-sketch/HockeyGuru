@@ -2,7 +2,7 @@
  "date": "2026-12-30",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-30T18:34:54",
+ "logged_at": "2026-12-30T20:55:03",
  "games": [
   {
    "game_id": 2026020637,
@@ -3584,7 +3584,7 @@
    "opp": "TOR",
    "game_id": 2026020641,
    "grade": "C",
-   "status": "Projected",
+   "status": "Confirmed",
    "dk": 11.56,
    "p_win": 0.583,
    "e_saves": 24.9,
@@ -3659,7 +3659,7 @@
    "opp": "WSH",
    "game_id": 2026020637,
    "grade": "D",
-   "status": "Projected",
+   "status": "Confirmed",
    "dk": 9.87,
    "p_win": 0.437,
    "e_saves": 24.2,
