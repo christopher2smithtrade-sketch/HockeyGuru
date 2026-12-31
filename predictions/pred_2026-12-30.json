@@ -2,7 +2,7 @@
  "date": "2026-12-30",
  "preseason": false,
  "backtest": false,
- "logged_at": "2026-12-31T02:39:35",
+ "logged_at": "2026-12-31T03:07:00",
  "games": [
   {
    "game_id": 2026020637,
@@ -2908,7 +2908,7 @@
    "team": "LAK",
    "opp": "TOR",
    "game_id": 2026020641,
-   "grade": "B+",
+   "grade": "OUT",
    "composite": 27.5,
    "p_goal": 0.2802,
    "e_sog": 2.31,
@@ -3418,7 +3418,7 @@
    "team": "TOR",
    "opp": "LAK",
    "game_id": 2026020641,
-   "grade": "D",
+   "grade": "OUT",
    "composite": 7.7,
    "p_goal": 0.118,
    "e_sog": 1.12,
