@@ -3921,5 +3921,189 @@
    "e_ga": 3.03,
    "main": true
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-30",
+  "matched": 202,
+  "scratched": 24,
+  "brier": 0.0995,
+  "sog_mae": 1.08,
+  "dk_mae": 4.4,
+  "hit_rate": 0.119,
+  "avg_p": 0.154,
+  "tiers": {
+   "C": {
+    "n": 39,
+    "p_sum": 7.841399999999998,
+    "hits": 7,
+    "sog": 70.0,
+    "e_sog": 72.28,
+    "dk": 262.8,
+    "e_dk": 292.69,
+    "hit_rate": 0.179,
+    "avg_p": 0.201,
+    "avg_sog": 1.79,
+    "avg_e_sog": 1.85,
+    "avg_dk": 6.7,
+    "avg_e_dk": 7.5
+   },
+   "D": {
+    "n": 123,
+    "p_sum": 11.403100000000002,
+    "hits": 7,
+    "sog": 118.0,
+    "e_sog": 142.25999999999996,
+    "dk": 469.70000000000044,
+    "e_dk": 625.49,
+    "hit_rate": 0.057,
+    "avg_p": 0.093,
+    "avg_sog": 0.96,
+    "avg_e_sog": 1.16,
+    "avg_dk": 3.8,
+    "avg_e_dk": 5.1
+   },
+   "B": {
+    "n": 15,
+    "p_sum": 3.6813000000000002,
+    "hits": 4,
+    "sog": 39.0,
+    "e_sog": 34.279999999999994,
+    "dk": 134.89999999999998,
+    "e_dk": 139.54999999999995,
+    "hit_rate": 0.267,
+    "avg_p": 0.245,
+    "avg_sog": 2.6,
+    "avg_e_sog": 2.29,
+    "avg_dk": 9.0,
+    "avg_e_dk": 9.3
+   },
+   "B+": {
+    "n": 13,
+    "p_sum": 3.8677,
+    "hits": 4,
+    "sog": 30.0,
+    "e_sog": 33.830000000000005,
+    "dk": 95.89999999999999,
+    "e_dk": 129.44,
+    "hit_rate": 0.308,
+    "avg_p": 0.298,
+    "avg_sog": 2.31,
+    "avg_e_sog": 2.6,
+    "avg_dk": 7.4,
+    "avg_e_dk": 10.0
+   },
+   "A": {
+    "n": 8,
+    "p_sum": 2.6823,
+    "hits": 1,
+    "sog": 23.0,
+    "e_sog": 22.32,
+    "dk": 76.2,
+    "e_dk": 94.39999999999999,
+    "hit_rate": 0.125,
+    "avg_p": 0.335,
+    "avg_sog": 2.88,
+    "avg_e_sog": 2.79,
+    "avg_dk": 9.5,
+    "avg_e_dk": 11.8
+   },
+   "A+": {
+    "n": 4,
+    "p_sum": 1.6472000000000002,
+    "hits": 1,
+    "sog": 10.0,
+    "e_sog": 14.620000000000001,
+    "dk": 50.2,
+    "e_dk": 59.120000000000005,
+    "hit_rate": 0.25,
+    "avg_p": 0.412,
+    "avg_sog": 2.5,
+    "avg_e_sog": 3.66,
+    "avg_dk": 12.6,
+    "avg_e_dk": 14.8
+   }
+  },
+  "partial": false,
+  "games_left": 0,
+  "goalie": {
+   "n": 10,
+   "started": 10,
+   "dk_mae": 6.9
+  },
+  "top_calls": [
+   {
+    "name": "Adrian Kempe",
+    "team": "LAK",
+    "grade": "A+",
+    "p_goal": 0.4509,
+    "g": 0,
+    "sog": 0,
+    "dk": 1.3
+   },
+   {
+    "name": "Tage Thompson",
+    "team": "BUF",
+    "grade": "A+",
+    "p_goal": 0.4123,
+    "g": 0,
+    "sog": 2,
+    "dk": 10.6
+   },
+   {
+    "name": "Leon Draisaitl",
+    "team": "EDM",
+    "grade": "A+",
+    "p_goal": 0.4122,
+    "g": 0,
+    "sog": 5,
+    "dk": 16.8
+   },
+   {
+    "name": "Alex Laferriere",
+    "team": "LAK",
+    "grade": "A+",
+    "p_goal": 0.3718,
+    "g": 2,
+    "sog": 3,
+    "dk": 21.5
+   },
+   {
+    "name": "Jared McCann",
+    "team": "SEA",
+    "grade": "A",
+    "p_goal": 0.3453,
+    "g": 0,
+    "sog": 3,
+    "dk": 5.8
+   },
+   {
+    "name": "Kevin Fiala",
+    "team": "LAK",
+    "grade": "A",
+    "p_goal": 0.3415,
+    "g": 0,
+    "sog": 1,
+    "dk": 1.5
+   },
+   {
+    "name": "Connor McDavid",
+    "team": "EDM",
+    "grade": "A",
+    "p_goal": 0.3402,
+    "g": 0,
+    "sog": 4,
+    "dk": 16.0
+   },
+   {
+    "name": "Jordan Eberle",
+    "team": "SEA",
+    "grade": "A",
+    "p_goal": 0.3392,
+    "g": 0,
+    "sog": 3,
+    "dk": 10.8
+   }
+  ],
+  "preseason": false
+ }
 }
