@@ -6009,5 +6009,189 @@
    "e_ga": 3.3,
    "main": false
   }
- ]
+ ],
+ "scored": {
+  "date": "2026-12-31",
+  "matched": 328,
+  "scratched": 41,
+  "brier": 0.1186,
+  "sog_mae": 1.0,
+  "dk_mae": 4.7,
+  "hit_rate": 0.149,
+  "avg_p": 0.155,
+  "tiers": {
+   "C": {
+    "n": 58,
+    "p_sum": 11.3562,
+    "hits": 9,
+    "sog": 84.0,
+    "e_sog": 102.05000000000001,
+    "dk": 365.70000000000016,
+    "e_dk": 422.78999999999996,
+    "hit_rate": 0.155,
+    "avg_p": 0.196,
+    "avg_sog": 1.45,
+    "avg_e_sog": 1.76,
+    "avg_dk": 6.3,
+    "avg_e_dk": 7.3
+   },
+   "A": {
+    "n": 12,
+    "p_sum": 4.208799999999999,
+    "hits": 5,
+    "sog": 22.0,
+    "e_sog": 32.11,
+    "dk": 125.39999999999999,
+    "e_dk": 147.52,
+    "hit_rate": 0.417,
+    "avg_p": 0.351,
+    "avg_sog": 1.83,
+    "avg_e_sog": 2.68,
+    "avg_dk": 10.4,
+    "avg_e_dk": 12.3
+   },
+   "D": {
+    "n": 204,
+    "p_sum": 19.963599999999996,
+    "hits": 19,
+    "sog": 185.0,
+    "e_sog": 245.7,
+    "dk": 927.4999999999994,
+    "e_dk": 1102.129999999999,
+    "hit_rate": 0.093,
+    "avg_p": 0.098,
+    "avg_sog": 0.91,
+    "avg_e_sog": 1.2,
+    "avg_dk": 4.5,
+    "avg_e_dk": 5.4
+   },
+   "B+": {
+    "n": 25,
+    "p_sum": 7.3934,
+    "hits": 4,
+    "sog": 53.0,
+    "e_sog": 60.26999999999999,
+    "dk": 218.10000000000008,
+    "e_dk": 252.89999999999995,
+    "hit_rate": 0.16,
+    "avg_p": 0.296,
+    "avg_sog": 2.12,
+    "avg_e_sog": 2.41,
+    "avg_dk": 8.7,
+    "avg_e_dk": 10.1
+   },
+   "B": {
+    "n": 26,
+    "p_sum": 6.419399999999999,
+    "hits": 10,
+    "sog": 68.0,
+    "e_sog": 57.459999999999994,
+    "dk": 305.70000000000005,
+    "e_dk": 233.26000000000005,
+    "hit_rate": 0.385,
+    "avg_p": 0.247,
+    "avg_sog": 2.62,
+    "avg_e_sog": 2.21,
+    "avg_dk": 11.8,
+    "avg_e_dk": 9.0
+   },
+   "A+": {
+    "n": 3,
+    "p_sum": 1.3676,
+    "hits": 2,
+    "sog": 11.0,
+    "e_sog": 11.18,
+    "dk": 58.0,
+    "e_dk": 48.41,
+    "hit_rate": 0.667,
+    "avg_p": 0.456,
+    "avg_sog": 3.67,
+    "avg_e_sog": 3.73,
+    "avg_dk": 19.3,
+    "avg_e_dk": 16.1
+   }
+  },
+  "partial": false,
+  "games_left": 0,
+  "goalie": {
+   "n": 16,
+   "started": 9,
+   "dk_mae": 6.7
+  },
+  "top_calls": [
+   {
+    "name": "Wyatt Johnston",
+    "team": "DAL",
+    "grade": "A+",
+    "p_goal": 0.5236,
+    "g": 2,
+    "sog": 3,
+    "dk": 29.5
+   },
+   {
+    "name": "Kyle Connor",
+    "team": "WPG",
+    "grade": "A+",
+    "p_goal": 0.4546,
+    "g": 0,
+    "sog": 5,
+    "dk": 15.5
+   },
+   {
+    "name": "Mitch Marner",
+    "team": "VGK",
+    "grade": "A+",
+    "p_goal": 0.3894,
+    "g": 1,
+    "sog": 3,
+    "dk": 13.0
+   },
+   {
+    "name": "Drake Batherson",
+    "team": "OTT",
+    "grade": "A",
+    "p_goal": 0.3755,
+    "g": 1,
+    "sog": 2,
+    "dk": 25.8
+   },
+   {
+    "name": "Tim St\u00fctzle",
+    "team": "OTT",
+    "grade": "A",
+    "p_goal": 0.3733,
+    "g": 0,
+    "sog": 2,
+    "dk": 8.0
+   },
+   {
+    "name": "Andrei Svechnikov",
+    "team": "CAR",
+    "grade": "A",
+    "p_goal": 0.3687,
+    "g": 0,
+    "sog": 2,
+    "dk": 4.3
+   },
+   {
+    "name": "Mark Stone",
+    "team": "VGK",
+    "grade": "A",
+    "p_goal": 0.3621,
+    "g": 0,
+    "sog": 2,
+    "dk": 3.0
+   },
+   {
+    "name": "Mark Scheifele",
+    "team": "WPG",
+    "grade": "A",
+    "p_goal": 0.3506,
+    "g": 1,
+    "sog": 1,
+    "dk": 10.0
+   }
+  ],
+  "preseason": false
+ }
 }
