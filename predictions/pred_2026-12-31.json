@@ -2,7 +2,7 @@
  "date": "2026-12-31",
  "preseason": false,
  "backtest": false,
- "logged_at": "2027-01-01T01:05:52",
+ "logged_at": "2027-01-01T01:42:48",
  "games": [
   {
    "game_id": 2026020642,
@@ -4831,7 +4831,7 @@
    "team": "DAL",
    "opp": "NYR",
    "game_id": 2026020649,
-   "grade": "C",
+   "grade": "OUT",
    "composite": 19.1,
    "p_goal": 0.2069,
    "e_sog": 1.97,
@@ -5086,7 +5086,7 @@
    "team": "NYR",
    "opp": "DAL",
    "game_id": 2026020649,
-   "grade": "OUT",
+   "grade": "D",
    "composite": 12.6,
    "p_goal": 0.1604,
    "e_sog": 1.35,
