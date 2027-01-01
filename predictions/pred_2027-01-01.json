@@ -2,7 +2,7 @@
  "date": "2027-01-01",
  "preseason": false,
  "backtest": false,
- "logged_at": "2027-01-01T18:58:58",
+ "logged_at": "2027-01-01T21:29:29",
  "games": [
   {
    "game_id": 2026020650,
@@ -3208,7 +3208,7 @@
    "team": "PIT",
    "opp": "MIN",
    "game_id": 2026020654,
-   "grade": "C",
+   "grade": "OUT",
    "composite": 18.0,
    "p_goal": 0.199,
    "e_sog": 1.86,
@@ -3547,18 +3547,18 @@
    "main": false
   },
   {
-   "pid": "8481519",
-   "name": "Spencer Knight",
+   "pid": "8482123",
+   "name": "Drew Commesso",
    "pos": "G",
    "team": "CHI",
    "opp": "BOS",
    "game_id": 2026020651,
    "grade": "D",
-   "status": "Projected",
-   "dk": 9.63,
+   "status": "Backup",
+   "dk": 9.26,
    "p_win": 0.449,
-   "e_saves": 25.2,
-   "e_ga": 3.2,
+   "e_saves": 25.1,
+   "e_ga": 3.28,
    "main": false
   },
   {
@@ -3682,6 +3682,21 @@
    "main": false
   },
   {
+   "pid": "8481519",
+   "name": "Spencer Knight",
+   "pos": "G",
+   "team": "CHI",
+   "opp": "BOS",
+   "game_id": 2026020651,
+   "grade": "D",
+   "status": "Projected",
+   "dk": 9.63,
+   "p_win": 0.449,
+   "e_saves": 25.2,
+   "e_ga": 3.2,
+   "main": false
+  },
+  {
    "pid": "8477480",
    "name": "Eric Comrie",
    "pos": "G",
@@ -3694,21 +3709,6 @@
    "p_win": 0.517,
    "e_saves": 24.5,
    "e_ga": 3.21,
-   "main": false
-  },
-  {
-   "pid": "8482123",
-   "name": "Drew Commesso",
-   "pos": "G",
-   "team": "CHI",
-   "opp": "BOS",
-   "game_id": 2026020651,
-   "grade": "D",
-   "status": "Backup",
-   "dk": 9.26,
-   "p_win": 0.449,
-   "e_saves": 25.1,
-   "e_ga": 3.28,
    "main": false
   },
   {
